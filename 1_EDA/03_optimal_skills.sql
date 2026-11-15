@@ -71,7 +71,11 @@ robust demand (386 postings). Pipeline orchestration is a high-value skill that 
 
 Because of the logarithmic scaling (LN), core essentials like SQL (1,128 jobs, $130k), 
 Python (1,133 jobs, $135k), Spark (503 jobs, $140k), and AWS (783 jobs, $137k) cluster 
-tightly at the top (0.9). They prove that mass market demand doesn't mean lower pay—high-volume foundational skills still yield great financial returns.Advanced Infrastructure Commands Higher Baselines:Specialized tools like Kubernetes ($150,500) and Kafka ($145,000) show that adding modern distributed systems and containerization skills to a data engineering resume pushes median salaries well past the $140k–$150k threshold while keeping optimal demand high.
+tightly at the top (0.9). They prove that mass market demand doesn't mean lower pay—high-volume 
+foundational skills still yield great financial returns.Advanced Infrastructure Commands Higher
+Baselines:Specialized tools like Kubernetes ($150,500) and Kafka ($145,000) show that adding modern 
+distributed systems and containerization skills to a data engineering resume pushes median salaries 
+well past the $140k–$150k threshold while keeping optimal demand high.
 
 ┌────────────┬───────────────┬──────────────┬─────────────────┬────────────────┐
 │   skills   │ median_salary │ demand_count │ ln_demand_count │ optimal_demand │
